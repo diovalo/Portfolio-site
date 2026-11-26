@@ -1,0 +1,2 @@
+// small layout numbers for the scans (generated)
+window.ASSETS={"anchors":{"eyeL":[0.3934,0.5348,0.8284],"eyeR":[0.6066,0.5342,0.8287],"jawL":[0.341,0.3424,0.5491],"jawR":[0.6465,0.3399,0.5478]},"heroInfo":{"aspect":0.53,"height":1.8532,"pad":0.0166,"depth":0.1154},"sideInfo":{"aspect":0.8271,"height":1.8817,"pad":0.0209},"sniperInfo":{"aspect":1.1437},"seatHand":[0.5695,0.4354,0.6],"seatAspect":0.8003,"seatGeo":{"handX":0.0989,"handY":-0.1149,"tipY":-0.1713,"thighY":-0.0848,"backX":-0.3316,"toeX":0.305}};
